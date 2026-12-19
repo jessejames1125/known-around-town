@@ -1,0 +1,20 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "SERVICE NAME",
+  "description": "What is included, in one or two plain sentences",
+  "provider": { "@type": "LocalBusiness", "name": "NAME", "telephone": "+1-AAA-BBB-CCCC" },
+  "areaServed": "TOWN",
+  "offers": {
+    "@type": "Offer",
+    "price": "149.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://WEBSITE/page-that-shows-this-price",
+    "priceValidUntil": "2027-12-31"
+  }
+}
+</script>
+<!-- Selling a physical or digital item? Use "@type": "Product" with the same "offers" block, plus "sku" and "image".
+     The price here MUST equal the price in the page text and in the payment link. One price, three places. -->

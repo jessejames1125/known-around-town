@@ -1,0 +1,24 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "NAME",
+  "description": "ONE SENTENCE: what you do and where",
+  "url": "https://WEBSITE/",
+  "telephone": "+1-AAA-BBB-CCCC",
+  "email": "EMAIL",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "STREET",
+    "addressLocality": "CITY",
+    "addressRegion": "ST",
+    "postalCode": "ZIP",
+    "addressCountry": "US"
+  },
+  "areaServed": ["TOWN 1", "TOWN 2"],
+  "openingHours": "Mo-Fr 08:00-17:00",
+  "sameAs": ["GOOGLE BUSINESS URL", "YELP URL", "FACEBOOK URL"]
+}
+</script>
+<!-- Change "LocalBusiness" to a closer type when one fits: Plumber, Electrician, Restaurant, Dentist, HairSalon,
+     AutoRepair, ProfessionalService, Store. Delete any line you cannot fill truthfully. -->

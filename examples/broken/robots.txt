@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Demo site: crawlers, including KnownAroundTownBot, are welcome.

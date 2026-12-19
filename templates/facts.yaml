@@ -1,0 +1,29 @@
+# The one source of truth. Every page, listing and data block is written FROM this file.
+# Fill only what is true. Leave a field empty rather than guess. The agent never invents facts.
+name:
+legal_name:
+what_we_do:            # one plain sentence: "Window cleaning and gutter cleaning for homes in Port Alder"
+phone:                 # ONE number, same everywhere
+phone_takes_texts:     # yes / no
+email:
+website:
+address:               # street, city, state, zip. Leave empty if you have no public storefront
+serves:                # towns or counties, or "online, ships to US"
+hours:                 # "Mon-Fri 8-5"
+years_in_business:
+services:              # each one a plain name, one per line
+  -
+offers:                # what can be bought or booked right now
+  - name:
+    price:             # a number, or "from 149", or "free quote"
+    link:              # hosted payment or booking link. Empty until it exists
+how_to_pay:            # card / cash / invoice
+policies:
+  refunds:
+  cancellation:
+profiles:              # pages that already exist for this business
+  google_business:
+  yelp:
+  facebook:
+  other:
+platform:              # Squarespace / Wix / WordPress / Shopify / GoDaddy / hand-coded / unknown

@@ -1,0 +1,18 @@
+# NAME
+
+> One sentence: what you do and where.
+
+- Phone (call or text): AAA-BBB-CCCC
+- Email: EMAIL
+- Address: STREET, CITY, ST ZIP
+- Hours: Mon-Fri 8-5
+
+## Services and prices
+- SERVICE: from $PRICE. Buy or book: https://LINK
+
+## Service area
+TOWN 1, TOWN 2
+
+## Policies
+- Refunds: ONE LINE
+- Cancellation: ONE LINE

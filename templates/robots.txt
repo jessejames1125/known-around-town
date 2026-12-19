@@ -1,0 +1,11 @@
+# Everyone is welcome, including AI search and assistant bots.
+User-agent: *
+Allow: /
+
+Sitemap: https://WEBSITE/sitemap.xml
+
+# To opt out of AI TRAINING only (not search), add these. Optional, the owner's choice:
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: Applebot-Extended
+# Disallow: /

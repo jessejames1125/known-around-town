@@ -1,0 +1,17 @@
+# Harbor Lantern Window Washing
+
+> Window cleaning, gutter cleaning and pressure washing in Port Alder, Fenmore and Dunsby. This is a fictional demo business used to test known-around-town. Not a real business.
+
+- Phone (call or text): (253) 555-0142
+- Email: hello@example.com
+- Address: 100 Example Wharf Road, Port Alder, WA
+- Hours: Monday to Friday, 8 to 5
+- Experience: 12 years serving Port Alder
+
+## Services
+- Window cleaning
+- Gutter cleaning
+- Pressure washing
+
+## Request a quote
+https://example.com/contact.html
