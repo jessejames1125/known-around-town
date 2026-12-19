@@ -1,6 +1,6 @@
-# Site builders: what you can and cannot edit
+# Site builders and what you can edit
 
-Platforms change. Check the builder's current help page before telling the owner something is impossible. This table is a starting point, not a promise.
+Platforms change. Check the builder's current help page before telling the owner something is impossible. This table is a starting point and not a promise.
 
 | Platform | JSON-LD and meta | robots.txt | llms.txt and sitemap | Notes |
 |---|---|---|---|---|
@@ -12,4 +12,4 @@ Platforms change. Check the builder's current help page before telling the owner
 | GoDaddy builder | Limited head access | Limited | Sitemap automatic | If JSON-LD cannot be added, put the facts in page text and fix listings harder. |
 | Facebook page only, or no site | n/a | n/a | n/a | Offer to build a one-page site first. Do not pretend a page is a site. |
 
-When a platform blocks a fix, say which fix, which check will keep failing, and what the owner can do instead. Never leave a check failing without telling them.
+When a platform blocks a fix, tell the owner which fix is blocked, which check will keep failing, and what they can do instead. Never leave a check failing without telling them.
